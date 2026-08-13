@@ -2,11 +2,11 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, ChevronDown, Menu, MoveUpRight, Play, Plus, X } from "lucide-react";
 
-const heroImage = "/manus-storage/ods8-hero_9e938918.jpg";
-const workImage = "/manus-storage/ods8-work_2916f50c.jpg";
-const innovationImage = "/manus-storage/ods8-innovation_5f13ae62.jpg";
-const communityImage = "/manus-storage/ods8-community_a1c8f42a.jpg";
-const markImage = "/manus-storage/ods8-mark_c789e1de.png";
+const heroImage = "/assets/ods8-hero.jpg";
+const workImage = "/assets/ods8-work.jpg";
+const innovationImage = "/assets/ods8-innovation.jpg";
+const communityImage = "/assets/ods8-community.jpg";
+const markImage = "/assets/ods8-mark.png";
 
 const pillars = [
   { number: "01", title: "Trabalho decente", copy: "Ambientes seguros, direitos respeitados e oportunidades que reconhecem o valor de cada pessoa.", accent: "terra" },
